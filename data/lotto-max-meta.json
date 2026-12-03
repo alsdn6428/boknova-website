@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:15:30.840Z",
+  "generatedAt": "2026-12-03T02:27:48.794Z",
   "totalDraws": 1292,
   "latestDate": "2026-12-01",
   "latestNumbers": [
@@ -17,15 +17,15 @@
     "url": "https://www.playnow.com/"
   },
   "sources": {
-    "playNowFetched": 1,
+    "playNowFetched": 0,
     "lottizenUsed": true,
     "lottizenSkipped": false
   },
   "merge": {
-    "added": 1,
-    "skippedSame": 3,
+    "added": 0,
+    "skippedSame": 2,
     "conflicts": 0,
     "rejected": [],
-    "changed": true
+    "changed": false
   }
 }
