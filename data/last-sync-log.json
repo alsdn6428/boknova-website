@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-05T12:04:22.215Z",
+  "at": "2026-12-05T20:35:04.739Z",
   "seedOnly": false,
-  "beforeCount": 1292,
+  "beforeCount": 1293,
   "afterCount": 1293,
   "latestDate": "2026-12-04",
-  "added": 1,
+  "added": 0,
   "conflicts": 0,
   "rejected": [],
   "missingSample": [],
   "sources": {
-    "playNowFetched": 1,
+    "playNowFetched": 0,
     "lottizenUsed": true,
     "lottizenSkipped": false
   },
