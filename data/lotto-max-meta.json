@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:08:33.949Z",
+  "generatedAt": "2026-12-26T16:27:59.909Z",
   "totalDraws": 1299,
   "latestDate": "2026-12-25",
   "latestNumbers": [
@@ -22,10 +22,10 @@
     "lottizenSkipped": false
   },
   "merge": {
-    "added": 1,
+    "added": 0,
     "skippedSame": 2,
     "conflicts": 0,
     "rejected": [],
-    "changed": true
+    "changed": false
   }
 }
