@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2027-01-01T21:48:54.551Z",
-  "totalDraws": 1300,
-  "latestDate": "2026-12-29",
+  "generatedAt": "2027-01-02T10:29:07.502Z",
+  "totalDraws": 1301,
+  "latestDate": "2027-01-01",
   "latestNumbers": [
+    2,
     3,
-    4,
-    10,
-    12,
-    34,
-    35,
-    37
+    14,
+    19,
+    29,
+    30,
+    48
   ],
-  "latestBonus": 33,
+  "latestBonus": 6,
   "attribution": {
     "text": "Draw data via PlayNow (BCLC) with Lottizen fallback",
     "url": "https://www.playnow.com/"
@@ -22,10 +22,10 @@
     "lottizenSkipped": false
   },
   "merge": {
-    "added": 0,
+    "added": 1,
     "skippedSame": 2,
     "conflicts": 0,
     "rejected": [],
-    "changed": false
+    "changed": true
   }
 }
